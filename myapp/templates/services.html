@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+{% load static %}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+<a href="{% url 'myhome' %}">Home</a>
+<a href="{% url 'myabout' %}">About</a>
+<a href="{% url 'myservices' %}">Services</a>
+<a href="{% url 'mycontact' %}">Contact</a>
+<a href="{% url 'mygallery' %}">Gallery</a>
+<h2>Services</h2>
+<p>These are the services we offer</p>
+<img src="{% static 'images/image4.jpg' %}" alt=""height="200"width="200">
+<ul>
+    <li>Delivery</li>
+    <li>Compensation</li>
+    <li>Booking</li>
+</ul>
+
+</body>
+</html>
